@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Build Smart Hardware Store demo site
+Sitemap: /sitemap.xml
